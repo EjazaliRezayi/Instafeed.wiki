@@ -1,1 +1,24 @@
-Welcome to the Instafeed wiki!
+
+# Welcome to Instaframe Meeting Schedule!
+***
+## Meeting #1 Jan. 29, 2021 (Duration: 2 hours)
+* Getting to know each other
+* Talking about main ideas
+* Organizing and setting up the github repository
+* Waiting for more information on Sprint 1
+***
+
+## Meeting #2 Jan. 30, 2021 (Duration: 1 hour and 40 minutes)
+* Discussing our choice of language
+* Emailing the teacher our idea and waiting approval
+* Staring to discuss our design (main page, feed, etc.)
+
+***
+## Meeting #3 Jan.31, 2021 (Duration: 3 hours and 10 minutes)
+* Decided on SwiftUI and Firebase for back-end
+* Discussing Final details about the design
+<p>  *** SPRINT 1 ***
+<p>USER STORIES / FEATURES Login - login page, post a picture, follow a user, comment on a picture.
+<p> Finalizing setting up our github environment 
+<p> Finalizing everything for Sprint 1
+
