@@ -17,6 +17,7 @@
 ## Meeting #3 Feb.24, 2021 (Duration: 2 hours and 10 minutes)
 * Decided on React and Firebase for back-end
 * Discussing Final details about the design
+* Final division of tasks and roles
 <p>  *** SPRINT 1 ***
 <p>USER STORIES / FEATURES Login - login page, post a picture, follow a user, comment on a picture.
 <p> Finalizing everything for Sprint 1
