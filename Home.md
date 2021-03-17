@@ -4,5 +4,6 @@ Welcome to the Instafeed wiki!
 
 ***
 <p> ->Front-End: Christiane, Khagik Chris
-<p> ->Back-End: Daren, Ejazali
+<p> ->Back-End: Daren, Ejazali, Khagik Chris
+
 
