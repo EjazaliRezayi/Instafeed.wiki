@@ -33,7 +33,7 @@
 * Debugging the code.
 * Testing.
 
-# Meeting #5 March.10, 2021 (Duration : 1 hour and 30 minutes)
+# Meeting #6 March.10, 2021 (Duration : 1 hour and 30 minutes)
 * Discussing the additional feature.
 * How to implement the new feature.
 
