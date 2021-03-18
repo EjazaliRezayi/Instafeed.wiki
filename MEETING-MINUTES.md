@@ -40,3 +40,29 @@
 <p>  *** SPRINT 3 ***
 <p>ADDITIONAL FEATURE : User profile & follow.
 
+***
+## Meeting #7 March.12, 2021 (Duration: 1 hour and 15 minutes)
+* Fixing issues regarding the front end
+* Fixing button on our website
+* discussing the bugs regarding the follow feature
+
+***
+## Meeting #8 March.13, 2021 (Duration: 50 minutes)
+* Deciding on the 4th feature
+* User profile feature
+
+***
+## Meeting #9 March.16, 2021 (Duration: 1 hour and 5 minutes)
+* Preparing block diagram
+* Discussing the correct Architecture
+* Going over sprint 3 evaluation
+
+***
+## Meeting #10 March.18, 2021 (Duration: 50 minutes)
+* Preparing sprint 3 presentation
+* Making sure everything is working well as well as the database
+
+***
+
+
+
