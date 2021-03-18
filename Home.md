@@ -1,5 +1,12 @@
 Welcome to the Instafeed wiki!
 ***
+
+***
+## Architecture
+
+
+***
+
 ###  Here are the Roles of Each Member!
 
 ***
