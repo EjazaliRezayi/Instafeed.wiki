@@ -1,7 +1,7 @@
 Welcome to the Instafeed wiki!
 ***
 
-***
+
 ## Architecture
 
 
