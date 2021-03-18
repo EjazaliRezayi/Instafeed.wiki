@@ -3,7 +3,7 @@ Welcome to the Instafeed wiki!
 
 
 ## Architecture
-
+![](https://github.com/EjazaliRezayi/Instafeed/blob/main/wiki_images/diagram.JPG)
 
 ***
 
