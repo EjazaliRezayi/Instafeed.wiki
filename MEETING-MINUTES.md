@@ -70,7 +70,7 @@
 <p>  *** SPRINT 4 ***
 
 ***
-## Meeting #12 March.28, 2021 (Duration: 30 minutes)
+## Meeting #12 March.28, 2021 (Duration: 50 minutes)
 * going over sprint 4 evaluation
 * checking if all features work well in the environment
 
