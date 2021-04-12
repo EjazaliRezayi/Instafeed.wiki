@@ -82,7 +82,8 @@
 ***
 ## Meeting #14 April.10, 2021 (Duration: 50 minutes)
 * Decided on recording our presentation
-* discussed all deliverables for the slides
+* discussed all deliverables for the slides 
+* Divided tasks as well as deadlines for each person
 
 
 
