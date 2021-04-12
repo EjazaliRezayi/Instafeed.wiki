@@ -62,12 +62,12 @@
 * Preparing sprint 3 presentation
 * Making sure everything is working well as well as the database
 
-<p>  *** SPRINT 4 ***
-
 ***
 ## Meeting #11 March.22, 2021 (Duration: 1 hour)
 * Switching our 4th feature to 'like a post' 
 * dividing tasks for implementation of 'Like' front-end and back-end 
+
+<p>  *** SPRINT 4 ***
 
 ***
 ## Meeting #12 March.28, 2021 (Duration: 30 minutes)
