@@ -11,7 +11,8 @@ Our team is following the Model-view-controller design pattern.
 ![](https://github.com/EjazaliRezayi/Instafeed/blob/main/wiki_images/diagram.JPG)
 
 ***
-<p>The following Diagram demonstrates the architecture involving the Front-End and Back-End:
+<p>The following Block Diagram demonstrates the architecture involving the Front-End and Back-End:
+![block diagram](https://github.com/EjazaliRezayi/Instafeed/blob/main/wiki_images/block.JPG)
 
 ###  Here are the Roles of Each Member!
 
