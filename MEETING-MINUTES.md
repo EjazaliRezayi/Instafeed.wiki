@@ -83,7 +83,12 @@
 ## Meeting #14 April.10, 2021 (Duration: 50 minutes)
 * Decided on recording our presentation
 * discussed all deliverables for the slides 
-* Divided tasks as well as deadlines for each person
+* Divided tasks on the presentation as well as deadlines for each person
 
+***
+## Meeting #15 April.14, 2021 (Duration: 1 hour)
+* Going over the presentation
+* Discussing the script for our recorded presentation
+* Going over sprint 4 demonstration 
 
 
